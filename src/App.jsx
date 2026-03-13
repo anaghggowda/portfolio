@@ -11,8 +11,8 @@ function App() {
   const [expandedImage, setExpandedImage] = useState(null)
 
   // Portfolio configuration
-  const githubProfile = 'https://github.com/codeWithPunith'
-  const contactEmail = 'codewithpunith@gmail.com'
+  const githubProfile = 'https://github.com/anaghggowda'
+  const contactEmail = 'anaghggowda@gmail.com'
   
   
   useEffect(() => {
@@ -57,72 +57,31 @@ function App() {
   const projects = [
     {
       id: 1,
-      title: 'Git',
-      description: 'Clone of Git using C language',
-      image: '/project1.png',
-      githubLink: 'https://github.com/codeWithPunith/git-clone',
+      title: 'PetCart ',
+      description: 'Online PetProduct Shopping Website',
+      image: '/Gemini_Generated_Image_y7o1rpy7o1rpy7o1.png',
+      githubLink: '',
      fullDescription: `
-A full Git-like version control system built entirely from scratch using the C programming language.
-It supports all essential version control operations including:
 
-• Initializing a repository (git init)
-• Tracking files using custom blob objects
-• Generating SHA-1 hashes for file integrity
-• Staging changes (git add)
-• Creating commits with proper metadata
-• Cloning a remote repository structure
 
-The project demonstrates deep understanding of file systems, hashing algorithms, pointers, data structures, and how real-world VCS tools like Git store and manage data internally.
+A full-stack e-commerce web application developed to provide a seamless online shopping experience for pet products.
+The project is built using HTML, CSS, and JavaScript for the front end, and PHP with SQL for the back end.
+
+It supports all essential e-commerce functionalities including:
+
+• User registration and secure login
+• Browsing pet products by category
+• Dynamic product listing with details and pricing
+• Adding products to cart and managing cart items
+• Order placement and basic checkout flow
+• Backend data management using SQL database
+
+The project demonstrates strong understanding of frontend web design, client-side scripting, server-side programming, database integration, and end-to-end application flow in a real-world online shopping system.
+
+
 `,
 
-      images: ['/p1-1.png', '/p1-2.png', '/p1-3.png'],
-    },
-    {
-      id: 2,
-      title: 'Multiplayer Chess Game',
-      description: 'A multiplayer chess game using socket programming',
-      image: '/project2.avif',
-      githubLink: 'https://github.com/codeWithPunith/Chess',
-      fullDescription: `
-A real-time multiplayer chess game built using socket programming for seamless online gameplay.
-Features a complete implementation of chess rules and networking protocols including:
-
-• Real-time game synchronization between players
-• Move validation and legal move checking
-• Socket programming for client-server communication
-• Live game updates 
-• Checkmate  detection
-• Player authentication and game state managements
-• Responsive user interface for optimal gameplay experience
-• Support for multiple concurrent games
-
-The project demonstrates expertise in network programming, game logic implementation, and creating interactive multiplayer applications with proper state management.
-`,
-      images: ['/p2-1.png', '/p2-2.png', '/p2-3.png'],
-    },
-    {
-      id: 3,
-      title: 'Fake News Detection Model',
-      description: 'Logistic Regression model to detect fake news',
-      image: '/project3.jpg',
-     // githubLink: 'https://github.com/codeWithPunith/fake-news-detection',
-      fullDescription: `
-A machine learning model built using Logistic Regression to accurately classify news articles as real or fake.
-This NLP project implements comprehensive data processing and analysis techniques including:
-
-• Data collection and preprocessing from multiple news sources
-• Text tokenization and feature extraction
-• TF-IDF vectorization for text representation
-• Logistic Regression model training and optimization
-• Model evaluation with precision, recall, and F1-score metrics
-• Cross-validation for robust performance assessment
-• Handling class imbalance in dataset
-• Real-time news classification capabilities
-• Achieved high accuracy ~95% 
-
-The project demonstrates strong understanding of machine learning fundamentals, natural language processing, data preprocessing, and model evaluation techniques.
-`,
-      images: ['/p3-1.png', '/p3-2.png', '/p3-3.png'],
+      images: ['Screenshot 2026-02-08 121908.png', '/Screenshot 2026-02-08 121954.png', '/Screenshot 2026-02-08 122020.png'],
     },
   ]
 
@@ -213,12 +172,12 @@ The project demonstrates strong understanding of machine learning fundamentals, 
           {/* Photo and Name */}
           {!showWelcome && (
             <div className={`content-wrapper ${showPhoto ? 'show' : ''}`}>
-              <div className={`image-placeholder ${showPhoto ? 'visible' : ''}`}>
+              {/* <div className={`image-placeholder ${showPhoto ? 'visible' : ''}`}>
                 <img src="/profilepic.jpg" alt="Profile" className="profile-image" />
                
-              </div>
+              </div> */}
               <div className={`name-container ${showName ? 'visible' : ''}`}>
-                <h1 className="name-title">PUNITH</h1>
+                <h1 className="name-title">Anagh G Gowda</h1>
                 
                 {/* About Me Section */}
                 <div className={`about-me-section ${showAbout ? 'visible' : ''}`}>
@@ -227,7 +186,7 @@ The project demonstrates strong understanding of machine learning fundamentals, 
                   </p>
                   <p className="about-description">
                     Passionate about building scalable systems and crafting elegant solutions to complex problems.
-                    Specialized in C, Java, JavaScript, and modern web technologies.
+                    Specialized in  Java full Stack, JavaScript, and modern web technologies.
                   </p>
                   
                   {/* Social Links */}
@@ -284,16 +243,15 @@ The project demonstrates strong understanding of machine learning fundamentals, 
           <div className="skill-category">
             <h3>Languages</h3>
             <div className="skill-tags">
-              <span className="skill-tag">C</span>
-              <span className="skill-tag">Python</span>
-              <span className="skill-tag">JavaScript</span>
               <span className="skill-tag">Java</span>
+              <span className="skill-tag">C</span>
+              <span className="skill-tag">JavaScript</span>
+              
             </div>
           </div>
           <div className="skill-category">
             <h3>Frontend</h3>
             <div className="skill-tags">
-              <span className="skill-tag">React</span>
               <span className="skill-tag">HTML/CSS</span>
               <span className="skill-tag">Responsive Design</span>
               <span className="skill-tag">Animation</span>
@@ -302,10 +260,10 @@ The project demonstrates strong understanding of machine learning fundamentals, 
           <div className="skill-category">
             <h3>Backend & Tools</h3>
             <div className="skill-tags">
-              <span className="skill-tag">Socket Programming</span>
-              <span className="skill-tag">Machine Learning</span>
-              <span className="skill-tag">Git</span>
-              <span className="skill-tag">Linux</span>
+              <span className="skill-tag">SQL</span>
+              <span className="skill-tag">JDBC</span>
+              {/* <span className="skill-tag">Git</span>
+              <span className="skill-tag">Linux</span> */}
             </div>
           </div>
         </div>
@@ -333,7 +291,7 @@ The project demonstrates strong understanding of machine learning fundamentals, 
 
       {/* Footer */}
       <footer className="footer">
-        <p>&copy; 2025 Punith. Built with React and passion for clean code.</p>
+        <p>&copy; 2025 Anagh. Built with React and passion for clean code.</p>
       </footer>
     </div>
   )
